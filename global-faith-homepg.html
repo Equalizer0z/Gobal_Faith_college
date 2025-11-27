@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title> Global Faith </title>
+<style>
+h1 {
+      font-family:Tahoma;
+      color:  lightskyblue;
+      text-shadow: 4px 4px 6px #fbfbfb;
+      text-align: center; }
+/* h2 {
+  text-align: right; } */
+p { font-family:Tahoma;
+      color:  lightskyblue;
+      text-shadow: 4px 4px 6px #fbfbfb;
+      font-size: 30px; }
+div { text-align: center; }
+
+body { background: #13171A;
+      color: #F6F7F8;
+      transition: background 0.3s, color 0.3s; }
+
+    body.light-mode {
+      background: #F6F7F8;
+      color: #13171A; }
+      
+    button .colorbutton .faithbutton h2{
+      margin-bottom: 20px;
+      float: right;
+}
+    img {
+      width: 280px;
+      height: 200px;
+      display: block;
+      margin: auto;
+    }
+
+    body {
+  margin: 0;
+  padding: 0;
+}
+
+h2, p {
+  margin: 10px;
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #06b2f0;
+}
+
+ul li {
+  float: left;
+}
+
+ul li a  {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+ul li a:hover {
+  background-color: #030303;
+}
+
+.signup-Button{
+float: right;
+}
+</style>
+</head>
+
+<ul>
+    <li><a href="global-faith-homepg.html">Home</a></li>
+    <li><a href="campus.html">Campus</a></li>
+    <li><a href="signup.html">Signup</a></li>
+    <li><a href="about.html">About</a></li>
+  </ul>
+<body>
+    <h1> Welcome to the Global Faiths Institute website!</h1>
+    <img src="GBF.png"> </img>
+     <p> This is the home page to the most holiest college in the world! Where EVERYONE is welcome no matter what you belive.</p>
+      
+      <div class="faithbutton">
+        <h2> Faith button 😇</h2>
+        <button onclick="showMessage()">Click Me!</button>
+      </div>
+
+      <div class="colorbutton">
+        <p id="demo"></p>
+        <button onclick="toggleMode()">Change the color!</button>
+      </div>
+
+<script>
+    // JavaScript will go here
+    function showMessage() {
+        document.getElementById("demo").innerHTML = "You are now Faithful we love you all 🤍🩵";
+        
+    }
+    function toggleMode() {
+      document.body.classList.toggle('light-mode');
+      const btn = document.getElementById("modeBtn");
+      if (document.body.classList.contains('light-mode')) {
+        btn.innerText = ":sun_with_face: Light Mode";
+      } else {
+        btn.innerText = ":new_moon_with_face: Dark Mode";
+      }
+    }
+</script>
+</body>
+</html>
